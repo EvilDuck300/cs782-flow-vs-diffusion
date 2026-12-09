@@ -1,0 +1,10 @@
+{
+  "who": "Aamr Ibrahim",
+  "model": "ddpm",
+  "steps": 50000,
+  "sec": 5438.479263305664,
+  "device": "cuda",
+  "params": 4233283,
+  "last_loss": 0.03368619084358215,
+  "smoke": false
+}

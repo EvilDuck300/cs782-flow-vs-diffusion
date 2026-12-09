@@ -1,0 +1,10 @@
+{
+  "who": "Christopher Maguschak",
+  "model": "flow",
+  "steps": 50000,
+  "sec": 5423.626333236694,
+  "device": "cuda",
+  "params": 4233283,
+  "last_loss": 0.1772404909133911,
+  "smoke": false
+}
